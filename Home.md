@@ -16,3 +16,6 @@ Coming soon - the following APIs:
 
 /api/nextbus/{routeId}/{stopId}/
 - schedule for route and stop with adherence when available
+
+Preview:
+http://lit-inlet-3610.herokuapp.com
