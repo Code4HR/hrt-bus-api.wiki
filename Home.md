@@ -5,14 +5,14 @@ Coming soon - the following APIs:
 /api/routes/
 - all active routes
 
-/api/route/<int:routeId>/
+/api/route/{routeId}/
 - active buses on route
 
-/api/bus/<int:busId>/
+/api/bus/{busId}/
 - checkin history for bus
 
-/api/stop/<city>/<intersection>/
+/api/stop/{city}/{intersection}/
 - nearest stop
 
-/api/nextbus/<int:routeId>/<int:stopId>/
+/api/nextbus/{routeId}/{stopId}/
 - schedule for route and stop with adherence when available
