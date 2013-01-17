@@ -12,7 +12,7 @@ Coming soon - the following APIs:
 - checkin history for bus
 
 /api/stop/{city}/{intersection}/
-- nearest stop
+- nearest stop: e.g. portsmouth/high+and+court/
 
 /api/nextbus/{routeId}/{stopId}/
 - schedule for route and stop with adherence when available
