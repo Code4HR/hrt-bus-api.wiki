@@ -6,7 +6,7 @@ Loosely follow this guide: https://devcenter.heroku.com/articles/python
 
 2. Install the [Heroku Toolbelt](https://toolbelt.heroku.com/) on your local workstation.
 
-3. In the top level directory, create a Virtualenv (v0.7):
+3. Fork this repo. Tn the top level directory, create a Virtualenv (v0.7):
 ```
 $ virtualenv venv --distribute
 New python executable in venv/bin/python
