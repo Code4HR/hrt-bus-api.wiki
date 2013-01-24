@@ -21,7 +21,7 @@ $ source venv/bin/activate
 
 5. Add the MongoDB URI
 ```
-heroku config:add MONGO_URI=mongodb://hrt_web_app:cfa@ds045897.mongolab.com:45897/hrt
+$ heroku config:add MONGO_URI=mongodb://hrt_web_app:cfa@ds045897.mongolab.com:45897/hrt
 ```
 
 5. Run the app!
