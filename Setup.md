@@ -19,9 +19,9 @@ Installing pip...............done.
 $ source venv/bin/activate
 ```
 
-5. Add the MongoDB URI
+5. Create a .env file with the following line
 ```
-$ heroku config:add MONGO_URI=mongodb://hrt_web_app:cfa@ds045897.mongolab.com:45897/hrt
+MONGO_URI=mongodb://hrt_web_app:cfa@ds045897.mongolab.com:45897/hrt
 ```
 
 5. Run the app!
