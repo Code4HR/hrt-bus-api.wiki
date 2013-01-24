@@ -1,4 +1,4 @@
-## Web App
+# Web App
 
 Loosely follow this guide: https://devcenter.heroku.com/articles/python
 
