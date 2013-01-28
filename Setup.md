@@ -1,5 +1,7 @@
 ### Web App
 
+_Let's try to ditch the Heroku tools and do this with just Python and Flask, which should be much easier._
+
 Loosely follow this guide: https://devcenter.heroku.com/articles/python
 
 1. Install Python 2.7 and Virtualenv. See this [guide](http://docs.python-guide.org/en/latest/starting/install/osx/) for guidance.
