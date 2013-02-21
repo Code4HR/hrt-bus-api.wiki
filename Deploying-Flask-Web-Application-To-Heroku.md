@@ -1,6 +1,4 @@
-### Web App
-
-_Let's try to ditch the Heroku tools and do this with just Python and Flask, which should be much easier._
+# Deploying Flask Web Application To Heroku
 
 Loosely follow this guide: https://devcenter.heroku.com/articles/python
 
