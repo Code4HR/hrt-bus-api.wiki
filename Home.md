@@ -1,1 +1,2 @@
-[Deploying To Heroku](https://github.com/brigade-hrva/hrt-bus-api/wiki/Deploying-To-Heroku)
+[[RESTful API]]
+[[Deploying To Heroku]]
