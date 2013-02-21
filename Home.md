@@ -1,2 +1,2 @@
-[[RESTful API]]
-[[Deploying To Heroku]]
+* [[RESTful API]]
+* [[Deploying To Heroku]]
