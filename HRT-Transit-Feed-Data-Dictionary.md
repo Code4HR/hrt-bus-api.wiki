@@ -46,12 +46,12 @@ Time,Date,Vehicle,Lat/Lon,Location Valid/Invalid,Adherence,Adherence Valid/Inval
 * Route
   * The unique identifier of the route on which the vehicle is traveling. Values match routes reported through GTFS
 * Direction
-  * Tells whether the bus inbound or outbound relative to a garage. 1 is inbound. 2 is outbound.
+  * Tells whether the bus inbound or outbound relative to a garage.
   * Example: `1` (outbound)
   * Example: `2` (inbound)
 
 * Stop
-  * (Ignore) A foreign key identifying the stop location within the Transit Master database. We are working to map this to a standard GTFS stop ID.
+  * Standard GTFS stop ID.
 
 * FAQ
   * Q: Why are some of the rows different?
