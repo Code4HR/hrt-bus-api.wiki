@@ -49,10 +49,8 @@ Time,Date,Vehicle,Lat/Lon,Location Valid/Invalid,Adherence,Adherence Valid/Inval
   * Tells whether the bus inbound or outbound relative to a garage.
   * Example: `1` (outbound)
   * Example: `2` (inbound)
-
 * Stop
   * Standard GTFS stop ID.
-
 * FAQ
   * Q: Why are some of the rows different?
   * A: We are constrained by what the the SpySocket.log can provide. In order to get all the information we need we log two data sets: location and time point crossing.
