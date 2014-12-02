@@ -1,11 +1,12 @@
 # RESTful API
+Prod API: http://api.hrtb.us/api/
 
 ## Routes
-* `/api/routes/active/`
+* `/api/routes/active/` sample: http://api.hrtb.us/api/routes/active/
 
 ## Buses
-* `/api/buses/on_route/<int:routeId>/`
-* `/api/buses/history/<int:busId>/`
+* `/api/buses/on_route/<int:routeId>/` sample: http://api.hrtb.us/api/buses/on_route/2/
+* `/api/buses/history/<int:busId>/`  sample: http://api.hrtb.us/api/buses/history/1245/ 
 
 ## Stops
 * `/api/stops/near/intersection/<city>/<intersection>/`
