@@ -2,15 +2,19 @@
 Prod API: http://api.hrtb.us/api/
 
 ## Routes
-* `/api/routes/active/` sample: http://api.hrtb.us/api/routes/active/
+* `/api/routes/active/`
+  * sample: http://api.hrtb.us/api/routes/active/
 
 ## Buses
-* `/api/buses/on_route/<int:routeId>/` sample: http://api.hrtb.us/api/buses/on_route/2/
-* `/api/buses/history/<int:busId>/`  sample: http://api.hrtb.us/api/buses/history/1245/ 
+* `/api/buses/on_route/<int:routeId>/` 
+  * sample: http://api.hrtb.us/api/buses/on_route/2/
+* `/api/buses/history/<int:busId>/`  
+  * sample: http://api.hrtb.us/api/buses/history/1245/ 
 
 ## Stops
 * `/api/stops/near/intersection/<city>/<intersection>/`
 * `/api/stops/near/<lat>/<lng>/`
+  * sample: http://api.hrtb.us/api/stops/near/36.8411416/76.13431090000002/
 
 ## Stop Times
 * `/api/stop_times/<int:routeId>/<int:stopId>/`
