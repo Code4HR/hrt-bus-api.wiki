@@ -18,3 +18,4 @@ Prod API: http://api.hrtb.us/api/
 
 ## Stop Times
 * `/api/stop_times/<int:routeId>/<int:stopId>/`
+   * sample: http://api.hrtb.us/api/stop_times/800/8002/
