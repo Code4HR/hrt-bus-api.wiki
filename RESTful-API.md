@@ -10,6 +10,8 @@ Prod API: http://api.hrtb.us/api/
   * sample: http://api.hrtb.us/api/buses/on_route/2/
 * `/api/buses/history/<int:busId>/`  
   * sample: http://api.hrtb.us/api/buses/history/1245/ 
+* `/api/buses/api/buses/<int:routeID>/`  
+  * http://api.hrtb.us/api/buses/routes/2/
 
 ## Stops
 * `/api/stops/near/intersection/<city>/<intersection>/`
