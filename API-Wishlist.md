@@ -26,7 +26,8 @@
   "direction": 0,
   "last_known_position": {
     "lat": "-78.234",
-    "lon": "32.000"
+    "lon": "32.000",
+    "adherence": 3535
   }
 }
 ```
@@ -52,7 +53,8 @@ Gets buses scheduled to arrive at stop `1337`
         "bus_number": "0123",
         "last_known_position": {
           "lat": "-78.234",
-          "lon": "32.000"
+          "lon": "32.000",
+          "adherence": 2342
         }
       }
       ...
@@ -82,7 +84,8 @@ Returns a list of `limit` Stops nearby the point.
         "bus_number": "0123",
         "last_known_position": {
           "lat": "-78.234",
-          "lon": "32.000"
+          "lon": "32.000",
+          "adherence": 2333
         }
       }
       ...
