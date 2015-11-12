@@ -3,13 +3,13 @@
 ## Stop
 ```
 {
-  stop_name: 'MACARTHUR SQUARE',
-  stop_id: '8004',
-  stop_position: {
-    lat: '-78.000',
-    lon: '32'
+  "stop_name": "MACARTHUR SQUARE",
+  "stop_id": "8004",
+  "stop_position": {
+    "lat": "-78.000",
+    "lon": "32"
   },
-  buses: [
+  "buses": [
     ... {buses} ...
   ]
 }
@@ -18,15 +18,15 @@
 ## Bus
 ```
 {
-  route: '300',
-  destination: 'SEABOARD & LIBERTY',
-  scheduled_time_of_arrival: <datestamp>
-  time_to_arrival: '11',
-  bus_id: '0123',
-  direction: 0,
-  last_known_position: {
-    lat: '-78.234',
-    lon: '32.000'
+  "route": "300",
+  "destination": "SEABOARD & LIBERTY",
+  "scheduled_time_of_arrival": <datestamp>
+  "time_to_arrival": "11",
+  "bus_id": "0123",
+  "direction": 0,
+  "last_known_position": {
+    "lat": "-78.234",
+    "lon": "32.000"
   }
 }
 ```
@@ -37,22 +37,22 @@ Gets buses scheduled to arrive at stop `1337`
 ```
 [
   {
-    stop_name: 'MACARTHUR SQUARE',
-    stop_id: '8004',
-    stop_position: {
-      lat: '-78.000',
-      lon: '32'
+    "stop_name": "MACARTHUR SQUARE",
+    "stop_id": "8004",
+    "stop_position": {
+      "lat": "-78.000",
+      "lon": "32"'
     },
-    buses: [
+    "buses": [
       {
-        route: '300',
-        destination: 'SEABOARD & LIBERTY',
-        scheduled_time_of_arrival: <datestamp>
-        time_to_arrival: '11',
-        bus_number: '0123',
-        last_known_position: {
-          lat: '-78.234',
-          lon: '32.000'
+        "route": "300",
+        "destination": "SEABOARD & LIBERTY",
+        "scheduled_time_of_arrival": <datestamp>
+        "time_to_arrival": "11",
+        "bus_number": "0123",
+        "last_known_position": {
+          "lat": "-78.234",
+          "lon": "32.000"
         }
       }
       ...
@@ -67,22 +67,22 @@ Returns a list of `limit` Stops nearby the point.
 ```
 [
   {
-    stop_name: 'MACARTHUR SQUARE',
-    stop_id: '8004',
-    stop_position: {
-      lat: '-78.000',
-      lon: '32'
+    "stop_name": "MACARTHUR SQUARE",
+    "stop_id": "8004",
+    "stop_position": {
+      "lat": "-78.000",
+      "lon": "32"'
     },
-    buses: [
+    "buses": [
       {
-        route: '300',
-        destination: 'SEABOARD & LIBERTY',
-        scheduled_time_of_arrival: <datestamp>
-        time_to_arrival: '11',
-        bus_number: '0123',
-        last_known_position: {
-          lat: '-78.234',
-          lon: '32.000'
+        "route": "300",
+        "destination": "SEABOARD & LIBERTY",
+        "scheduled_time_of_arrival": <datestamp>
+        "time_to_arrival": "11",
+        "bus_number": "0123",
+        "last_known_position": {
+          "lat": "-78.234",
+          "lon": "32.000"
         }
       }
       ...
