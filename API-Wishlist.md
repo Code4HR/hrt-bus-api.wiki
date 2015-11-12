@@ -23,6 +23,7 @@
   scheduled_time_of_arrival: <datestamp>
   time_to_arrival: '11',
   bus_id: '0123',
+  direction: 0,
   last_known_position: {
     lat: '-78.234',
     lon: '32.000'
