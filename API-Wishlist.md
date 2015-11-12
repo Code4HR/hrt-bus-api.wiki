@@ -1,5 +1,20 @@
 # Schema
 
+## Stop
+```
+{
+  stop_name: 'MACARTHUR SQUARE',
+  stop_id: '8004',
+  stop_position: {
+    lat: '-78.000',
+    lon: '32'
+  },
+  buses: [
+    ... {buses} ...
+  ]
+}
+```
+
 ## Bus
 ```
 {
