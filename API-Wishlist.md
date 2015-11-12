@@ -1,6 +1,6 @@
 # Schema
 
-### Bus
+## Bus
 ```
 {
   route: '300',
@@ -15,6 +15,7 @@
 }
 ```
 
+# API Calls
 ```GET /stop/1337```
 Gets buses scheduled to arrive at stop `1337`
 
