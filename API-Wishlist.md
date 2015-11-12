@@ -1,3 +1,20 @@
+# Schema
+
+### Bus
+```
+{
+  route: '300',
+  destination: 'SEABOARD & LIBERTY',
+  scheduled_time_of_arrival: <datestamp>
+  time_to_arrival: '11',
+  bus_number: '0123',
+  last_known_position: {
+    lat: '-78.234',
+    lon: '32.000'
+  }
+}
+```
+
 ```GET /stop/1337```
 Gets buses scheduled to arrive at stop `1337`
 
