@@ -1,5 +1,5 @@
 ```GET /stop/1337```
-Gets buses scheduled to 
+Gets buses scheduled to arrive at stop `1337`
 
 ```GET /stop?lat=-78&lon=32&limit=3```
 Returns a list of `limit` Stops nearby the point.
