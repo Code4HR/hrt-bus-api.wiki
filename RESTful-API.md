@@ -16,7 +16,7 @@ Prod API: http://api.hrtb.us/api/
 ## Stops
 * `/api/stops/near/intersection/<city>/<intersection>/`
 * `/api/stops/near/<lat>/<lng>/`
-  * sample: http://api.hrtb.us/api/stops/near/36.8411416/76.13431090000002/
+  * sample: http://api.hrtb.us/api/stops/near/36.8411416/-76.13431090000002/
 
 ## Stop Times
 * `/api/stop_times/<int:routeId>/<int:stopId>/`
