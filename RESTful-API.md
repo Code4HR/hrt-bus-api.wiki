@@ -25,6 +25,6 @@ Prod API: http://api.hrtb.us/api/
 ### V2 Api
 
 ## Stop Times
-* `/api/stop_times/<int:routeId>/<int:stopId>/`
-   * sample: http://api.hrtb.us/v2/api/stop_times/800/8002
+* `/api/stops/near/<lat>/<lng>/`
+   * sample: http://api.hrtb.us/api/v2/stops/near/36.8411416/-76.13431090000002/
    * returns routes with attached stop times
