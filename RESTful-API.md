@@ -28,3 +28,7 @@ Prod API: http://api.hrtb.us/api/
 * `/api/stops/near/<lat>/<lng>/`
    * sample: http://api.hrtb.us/api/v2/stops/near/36.8411416/-76.13431090000002/
    * returns routes with attached stop times
+
+* `/api/stops?id=8004,8008/`
+   * sample: http://api.hrtb.us/api/v2/stops/api/stops?id=8004,8008/
+   * returns routes with attached stop times 
