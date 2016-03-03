@@ -30,5 +30,5 @@ Prod API: http://api.hrtb.us/api/
    * returns routes with attached stop times
 
 * `/api/stops?id=8004,8008/`
-   * sample: http://api.hrtb.us/api/v2/stops/api/stops?id=8004,8008/
+   * sample: http://api.hrtb.us/api/v2/stops?id=8004,8008
    * returns routes with attached stop times 
