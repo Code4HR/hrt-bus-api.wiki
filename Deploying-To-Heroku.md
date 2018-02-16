@@ -8,7 +8,7 @@ Loosely follow this guide: https://devcenter.heroku.com/articles/python
 
 ### Local workstation setup
 
-1. Install the [Heroku Toolbelt](https://toolbelt.heroku.com/) on your local workstation.
+1. Install the [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli).
 
 2. Install Flask
 ```
@@ -19,14 +19,14 @@ pip install Flask
 
 4. Create a file named `.env` in the root of the repo and give it the following content.
 ```
-MONGO_URI=mongodb://hrt_web_app:cfa@ds045897.mongolab.com:45897/hrt
+MONGODB_URI=mongodb://<URI>
 ```
 
 ### Start Flask app inside a Virtualenv
 
-1. In the top level directory, create a Virtualenv (v0.7):
+1. In the top level directory, create a VirtualENV:
 ```
-virtualenv venv --distribute
+virtualenv venv
 ```
 
 2. Activate the new environment
